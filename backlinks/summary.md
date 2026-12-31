@@ -1,9 +1,9 @@
 # Love My Uniform backlink verification
 
-Checked: 2026-12-30 14:18 UTC
+Checked: 2026-12-31 14:31 UTC
 
-Verified direct HTML links: 2
-Not found on the fetched page: 3
+Verified direct HTML links: 3
+Not found on the fetched page: 2
 Unknown / blocked / manual checks needed: 2
 
 This verifies links on the listed pages only. It does not create links,
