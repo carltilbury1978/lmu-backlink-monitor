@@ -1,10 +1,10 @@
 # Love My Uniform backlink verification
 
-Checked: 2027-01-01 14:57 UTC
+Checked: 2027-01-02 13:43 UTC
 
-Verified direct HTML links: 4
-Not found on the fetched page: 1
-Unknown / blocked / manual checks needed: 2
+Verified direct HTML links: 2
+Not found on the fetched page: 2
+Unknown / blocked / manual checks needed: 3
 
 This verifies links on the listed pages only. It does not create links,
 rank their SEO value, bypass verification, or submit directory listings.
